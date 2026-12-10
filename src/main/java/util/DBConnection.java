@@ -15,7 +15,7 @@ public class DBConnection {
         return DriverManager.getConnection(
                 env("DB_URL", "jdbc:postgresql://ep-sweet-credit-awyptl5r-pooler.c-12.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"),
                 env("DB_USER", "neondb_owner"),
-                env("DB_PASSWORD", "npg_wp3yKb6jIMri"));
+                env("DB_PASSWORD", "npg_K4iuk0zCXtEp"));
     }
 
     private static String env(String name, String defaultValue) {
